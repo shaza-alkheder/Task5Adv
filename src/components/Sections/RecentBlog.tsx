@@ -26,8 +26,8 @@ const RecentBlog = () => {
                             className={`
                                 min-w-0
                                 ${index === 0 ? "lg:row-span-2" : ""}
-                                ${index === 1 || index === 2
-                                    ? "flex flex-col lg:flex-row gap-4"
+                               ${index === 1 || index === 2
+                                    ? "flex flex-col md:flex-row gap-4"
                                     : ""}
                                 ${index === 3
                                     ? "lg:col-span-2 grid grid-cols-1 lg:grid-cols-2 gap-6 items-center"
@@ -37,21 +37,23 @@ const RecentBlog = () => {
                             <Link
                                 to={`/blog/${post.id}`}
                                 className={`
-                                    block min-w-0
-                                    ${index === 1 || index === 2
-                                        ? "lg:w-1/2 lg:shrink-0"
+        block min-w-0
+        ${index === 1 || index === 2
+                                        ? "md:w-1/2 md:shrink-0 md:self-stretch"
                                         : ""}
-                                `}
+    `}
                             >
                                 <img
                                     src={post.image}
                                     alt={post.title}
                                     className={`
-                                        w-full object-cover
-                                        ${index === 0
-                                            ? "aspect-16/6 mb-6"
-                                            : "aspect-video"}
-                                    `}
+                                   w-full
+                                    ${index === 0
+                                            ? "aspect-[16/6] mb-6"
+                                            : index === 1 || index === 2
+                                                ? "aspect-video md:aspect-auto md:h-full"
+                                                : "aspect-video"}
+    `}
                                 />
                             </Link>
 
@@ -76,10 +78,12 @@ const RecentBlog = () => {
                                     </Link>
                                 </div>
 
-                                <p className="text-[#667085] dark:text-gray-400 mt-3 leading-6 text-base line-clamp-3">
+                                <p
+                                    className={`text-[#667085] dark:text-gray-400 mt-3 leading-6 text-base ${index === 3 ? "line-clamp-4 pr-10 pl-3" : "line-clamp-3 "
+                                        }`}
+                                >
                                     {post.description}
                                 </p>
-
                                 <div className="flex flex-wrap gap-2 mt-6">
                                     {post.categories.map((category, i) => (
                                         <span
