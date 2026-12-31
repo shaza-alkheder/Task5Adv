@@ -60,7 +60,7 @@ const RecentBlog = () => {
                             <div className="flex-1 min-w-0 mt-3">
 
                                 <p className="font-semibold text-sm text-[#6941C6]">
-                                    {post.date}
+                                    {post.author}  {post.date}
                                 </p>
 
                                 <div className="flex justify-between mt-3 pr-3">

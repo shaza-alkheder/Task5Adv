@@ -21,7 +21,7 @@ const PostCard = ({ post, className = "" }: PostCardProps) => {
 
 
                 <p className="text-sm font-semibold text-[#6941C6] mt-8">
-                    {post.date}
+                    {post.author} {post.date}
                 </p>
 
 

@@ -59,7 +59,7 @@ const BlogDetail = () => {
                     </aside>
                     <div className="order-1 lg:order-2 min-w-0">
                         <p className="text-sm font-semibold text-[#6941C6]">
-                            {post.date}
+                            {post.author}  {post.date}
                         </p>
                         <h1 className="text-4xl  font-bold leading-8 text-[#1A1A1A] dark:text-white mt-8 ">
                             {post.title}
