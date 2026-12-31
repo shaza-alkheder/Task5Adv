@@ -1,4 +1,8 @@
 export interface PostSection {
+    title?: string;
+    subTitle?: string;
+    headindSubTitle?: string;
+    // imgHeadindSubTitle?: string;
     image: string;
     content: string;
 }
@@ -47,3 +51,4 @@ export interface FooterSocial {
 export interface FooterProps {
     links?: FooterSocial[];
 }
+

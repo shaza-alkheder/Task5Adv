@@ -3,11 +3,12 @@ import type { Post, PostsInterface } from "../../interfaces"
 import { GoArrowUpRight } from "react-icons/go"
 interface PostCardProps {
     post: Post;
+    className?: string;
 }
-const PostCard = ({ post }: PostCardProps) => {
+const PostCard = ({ post, className = "" }: PostCardProps) => {
     return (
         <>
-            <div className="flex flex-col min-w-0 ">
+            <div className={`flex flex-col min-w-0 ${className}`}>
 
 
                 <Link to={`/blog/${post.id}`}>

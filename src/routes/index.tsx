@@ -2,7 +2,7 @@ import { createBrowserRouter } from "react-router-dom";
 import Root from "../pages/Root";
 import BlogPage from "../pages/BlogPage";
 import NewsletterPage from "../pages/NewsletterPage";
-import BlogDetails from "../pages/BlogDetails";
+import BlogDetails from "../pages/BlogDetailsPage";
 
 export const routes = createBrowserRouter([
     {

@@ -1002,6 +1002,49 @@ export const posts: Post[] = [
             },
         ],
 
-        sections: [],
+        sections: [
+            {
+                title: "Introduction",
+                subTitle: "The importance of great UX design",
+                headindSubTitle: "Creating experiences users love",
+                image: "/imgpost1.png",
+                content: "Great user experience design goes beyond creating beautiful interfaces. It focuses on understanding users, solving their problems, and making every interaction simple and meaningful."
+            },
+            {
+                title: "Understand Your Audience",
+                subTitle: "Know who you are designing for",
+                headindSubTitle: "Research is the foundation",
+                image: "/imgpost2.png",
+                content: "Before starting any design project, take time to understand your audience. Explore their needs, behaviors, goals, and challenges to create solutions that truly make a difference."
+            },
+            {
+                title: "Build a Clear Structure",
+                subTitle: "Organize information effectively",
+                headindSubTitle: "Make navigation effortless",
+                image: "/imgpost3.png",
+                content: "A clear structure helps users find what they need without confusion. Use meaningful sections, consistent layouts, and intuitive navigation to improve the overall experience."
+            },
+            {
+                title: "Focus on Visual Design",
+                subTitle: "Create a consistent visual language",
+                headindSubTitle: "Every detail matters",
+                image: "/imgpost4.png",
+                content: "Colors, typography, spacing, and images all contribute to the user's perception of a product. Consistency across these elements creates a professional and memorable interface."
+            },
+            {
+                title: "Test and Improve",
+                subTitle: "Learn from real user feedback",
+                headindSubTitle: "Design is an ongoing process",
+                image: "/imgpost5.png",
+                content: "Testing your designs with real users helps reveal usability issues and unexpected challenges. Collect feedback, analyze the results, and make improvements based on what you learn."
+            },
+            {
+                title: "Conclusion",
+                subTitle: "Turn good ideas into great experiences",
+                headindSubTitle: "Keep the user at the center",
+                image: "/imgpost6.png",
+                content: "Successful UX design requires research, creativity, and continuous improvement. By keeping users at the center of every decision, you can build products that are both useful and enjoyable."
+            }
+        ]
     },
 ];
