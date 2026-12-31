@@ -17,7 +17,7 @@ const Footer = ({ links = footerLinks }: FooterProps) => {
                             key={item.label}
                             href={item.href}
                             target="_blank"
-                            rel="noopener noreferrer"
+                            rel=""
                             className="transition-colors"
                         >
                             {item.label}
