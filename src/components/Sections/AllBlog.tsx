@@ -12,7 +12,8 @@ const AllBlog = () => {
         currentPage,
         postsPerPage,
     } = useSelector((state: RootState) => state.posts);
-    const orderedPosts = [...posts].reverse();
+    // const orderedPosts = [...posts].reverse();
+    const orderedPosts = posts;
     const totalPages = Math.ceil(orderedPosts.length / postsPerPage);
 
     const startIndex = (currentPage - 1) * postsPerPage;

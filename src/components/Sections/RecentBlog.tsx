@@ -27,7 +27,7 @@ const RecentBlog = () => {
                                 min-w-0
                                 ${index === 0 ? "lg:row-span-2" : ""}
                                ${index === 1 || index === 2
-                                    ? "flex flex-col md:flex-row gap-4"
+                                    ? "flex flex-col md:flex-row gap-4 "
                                     : ""}
                                 ${index === 3
                                     ? "lg:col-span-2 grid grid-cols-1 lg:grid-cols-2 gap-6 items-center"
@@ -65,7 +65,8 @@ const RecentBlog = () => {
 
                                 <div className="flex justify-between mt-3 pr-3">
                                     <Link to={`/blog/${post.id}`}>
-                                        <h3 className="font-semibold text-2xl text-[#1A1A1A] dark:text-white">
+                                        <h3 className={`font-semibold text-2xl text-[#1A1A1A] dark:text-white ${index === 1 || index === 2 ? "md:text-lg lg:text-lg" : ""
+                                            }`}>
                                             {post.title}
                                         </h3>
                                     </Link>
